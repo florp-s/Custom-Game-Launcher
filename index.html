@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custom Game Launcher</title>
+<style>
+body{background:#1c1917;color:#f5efe6;font:17px/1.6 "Segoe UI",sans-serif;max-width:680px;margin:auto;padding:32px 16px}
+h1,h2{font-family:"Segoe Print",cursive;font-weight:400;line-height:1.3}
+h2{border-bottom:1px solid #3d3530;margin-top:40px}
+img{max-width:100%;border-radius:10px}
+a{color:#e58a63}code{background:#292421;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}
+</style></head><body>
+<h1>Custom Game Launcher</h1>
+<p><strong>Bypass intruding launchers.</strong></p>
+<p>A small Windows launcher that keeps my games in one window.</p>
+<p><img src="preview.png" alt="The app, shown with placeholder pictures"></p>
+<h2>What it does</h2>
+<ul>
+<li>Starts each game, or opens its official launcher</li>
+<li>Finds some installed games automatically</li>
+<li>Tracks hours played while the app is open</li>
+<li>Downloads game icons from Apple's App Store search</li>
+<li>Matches each color stripe to the game's picture</li>
+</ul>
+<h2>Setup</h2>
+<ol>
+<li>Install Python 3.10 or newer from <a href="https://www.python.org/downloads/">python.org</a>.</li>
+<li>Download <code>game_hub.pyw</code> and double-click it.</li>
+<li>Click <strong>Auto-find</strong>, then use <strong>⋯ → Set game</strong> for anything it missed.</li>
+<li>Use <strong>⋯ → Set launcher</strong> so the <strong>Update</strong> button works.</li>
+</ol>
+<p>To make an <code>.exe</code>, put <code>build_app.bat</code> next to <code>game_hub.pyw</code> and double-click it. The app appears in the <code>dist</code> folder.</p>
+<h2>The ⋯ menu</h2>
+<ul>
+<li><strong>Set game / Set launcher:</strong> choose what Play and Update open</li>
+<li><strong>Choose color / Choose picture:</strong> change how a row looks</li>
+<li><strong>Launch options:</strong> text passed to the game when it starts</li>
+<li><strong>Track time with:</strong> the program name to watch in Task Manager</li>
+<li><strong>Move up / Remove:</strong> arrange your list</li>
+</ul>
+<h2>Game notes</h2>
+<ul>
+<li><strong>Wuthering Waves:</strong> choosing <code>Client-Win64-Shipping.exe</code> with the launch option <code>-krqlv=hd</code> (or <code>sd</code>, <code>uhd</code>) worked on my PC. This is unofficial, may break after an update, and its account risk is unknown.</li>
+<li><strong>Arknights: Endfield and Silver Palace:</strong> set the official launcher as the game if they crash when opened directly.</li>
+</ul>
+<h2>Your data</h2>
+<p>Settings and hours are saved in your user folder, in <code>.game_hub.json</code> and <code>.game_hub_profile.json</code>. Icons are saved in <code>.game_hub_icons</code>.</p>
+<p>This is a personal fan project, not affiliated with any game's developer or publisher.</p>
+</body></html>
