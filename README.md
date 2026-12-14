@@ -2,6 +2,8 @@
 
 **Bypass intruding launchers.**
 
+**[Visit the project page](https://florp-s.github.io/Custom-Game-Launcher/)**
+
 A small Windows launcher that keeps my games in one window.
 
 ![The app, shown with placeholder pictures](preview.png)
